@@ -48,8 +48,8 @@ export default function HomePage() {
               label: "Grading",
               title: "Grading & Excavating",
               description: "Precision site preparation to ensure perfect soil levels and property drainage for your home.",
-              imageSrc: "https://img.b2bpic.net/free-photo/heavy-excavator-digging-day-light_23-2149194829.jpg",
-              imageAlt: "Heavy excavator for digging on day light",
+              imageSrc: "https://img.b2bpic.net/free-photo/scene-construction-site-with-equipment_23-2151317290.jpg",
+              imageAlt: "Scene of construction site with equipment",
               cta: {
                 text: "Get Estimate",
                 href: "#contact"
@@ -59,8 +59,8 @@ export default function HomePage() {
               label: "Waterproofing",
               title: "Basement Waterproofing",
               description: "Complete protection against leaks, moisture, and foundation water intrusion to keep your basement dry.",
-              imageSrc: "https://img.b2bpic.net/free-photo/photo-ground-texture-pattern_58702-13426.jpg",
-              imageAlt: "close up of ground texture",
+              imageSrc: "https://img.b2bpic.net/free-photo/creative-background-with-tiles-bricks-texture_23-2149640540.jpg",
+              imageAlt: "Creative background with tiles/bricks texture",
               cta: {
                 text: "Get Estimate",
                 href: "#contact"
@@ -81,8 +81,8 @@ export default function HomePage() {
               label: "Masonry",
               title: "Masonry Repairs",
               description: "Professional masonry work and foundation wall reinforcement designed to keep structural ground intact.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bricklaying-construction-worker-building-brick-wall_1150-14757.jpg",
-              imageAlt: "Bricklaying. Construction worker building a brick wall.",
+              imageSrc: "https://img.b2bpic.net/free-photo/construction-electrician-cuts-voltage-cable-repair_169016-12098.jpg",
+              imageAlt: "A construction electrician cuts a voltage cable during a repair",
               cta: {
                 text: "Get Estimate",
                 href: "#contact"
@@ -103,8 +103,8 @@ export default function HomePage() {
               tag: "Dirt Work",
               meta: "Site Prep",
               description: "Levelling and contouring soil to ensure proper water runoff away from your property foundation.",
-              imageSrc: "https://img.b2bpic.net/free-photo/scene-construction-site-with-equipment_23-2151317297.jpg",
-              imageAlt: "Scene of construction site with equipment",
+              imageSrc: "https://img.b2bpic.net/free-photo/excavator-digging-ground-day-light_23-2149194797.jpg",
+              imageAlt: "Excavator digging in the ground on day light",
               href: "#contact"
             },
             {
@@ -121,8 +121,8 @@ export default function HomePage() {
               tag: "Waterproofing",
               meta: "Sealing",
               description: "Exterior foundation sealing and protective moisture barriers to keep basements dry year round.",
-              imageSrc: "https://img.b2bpic.net/free-photo/worker-performs-overhaul-roof-residential-building_181624-61003.jpg",
-              imageAlt: "Worker performs overhaul of the roof of a residential building",
+              imageSrc: "https://img.b2bpic.net/free-photo/construction-site-with-shovel-handle_23-2148254076.jpg",
+              imageAlt: "Construction site with shovel handle",
               href: "#contact"
             },
             {
@@ -130,8 +130,8 @@ export default function HomePage() {
               tag: "Masonry",
               meta: "Restoration",
               description: "Expert structural brickwork, block repairs, and foundation wall reinforcement for lasting strength.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bricklayer-worker-installing-brick-masonry-exterior-wall-with-trowel-putty-knife_1150-10143.jpg",
-              imageAlt: "Bricklayer worker installing brick masonry on exterior wall with trowel putty knife",
+              imageSrc: "https://img.b2bpic.net/free-photo/extreme-sports-ropejumping_1385-3148.jpg",
+              imageAlt: "Extreme sports Ropejumping",
               href: "#contact"
             },
             {
