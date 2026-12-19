@@ -48,8 +48,8 @@ export default function HomePage() {
               label: "Grading",
               title: "Grading & Excavating",
               description: "Precision site preparation to ensure perfect soil levels and property drainage for your home.",
-              imageSrc: "https://img.b2bpic.net/free-photo/heavy-excavator-digging-day-light_23-2149194829.jpg",
-              imageAlt: "Heavy excavator for digging on day light",
+              imageSrc: "photo://land grading excavator site preparation soil leveling",
+              imageAlt: "Land grading excavator leveling soil on residential site",
               cta: {
                 text: "Get Estimate",
                 href: "#contact"
@@ -59,8 +59,8 @@ export default function HomePage() {
               label: "Waterproofing",
               title: "Basement Waterproofing",
               description: "Complete protection against leaks, moisture, and foundation water intrusion to keep your basement dry.",
-              imageSrc: "https://img.b2bpic.net/free-photo/photo-ground-texture-pattern_58702-13426.jpg",
-              imageAlt: "close up of ground texture",
+              imageSrc: "photo://basement waterproofing foundation seal water protection installation",
+              imageAlt: "Contractor installing basement foundation waterproofing barrier",
               cta: {
                 text: "Get Estimate",
                 href: "#contact"
@@ -81,8 +81,8 @@ export default function HomePage() {
               label: "Masonry",
               title: "Masonry Repairs",
               description: "Professional masonry work and foundation wall reinforcement designed to keep structural ground intact.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bricklaying-construction-worker-building-brick-wall_1150-14757.jpg",
-              imageAlt: "Bricklaying. Construction worker building a brick wall.",
+              imageSrc: "photo://foundation masonry repair brick bricklayer structural restoration",
+              imageAlt: "Masonry repair on foundation wall and brick structure",
               cta: {
                 text: "Get Estimate",
                 href: "#contact"
@@ -103,8 +103,8 @@ export default function HomePage() {
               tag: "Dirt Work",
               meta: "Site Prep",
               description: "Levelling and contouring soil to ensure proper water runoff away from your property foundation.",
-              imageSrc: "https://img.b2bpic.net/free-photo/scene-construction-site-with-equipment_23-2151317297.jpg",
-              imageAlt: "Scene of construction site with equipment",
+              imageSrc: "photo://property grading excavator site slope leveling dirt work",
+              imageAlt: "Grading excavator shaping land and soil contour on property",
               href: "#contact"
             },
             {
@@ -121,8 +121,8 @@ export default function HomePage() {
               tag: "Waterproofing",
               meta: "Sealing",
               description: "Exterior foundation sealing and protective moisture barriers to keep basements dry year round.",
-              imageSrc: "https://img.b2bpic.net/free-photo/worker-performs-overhaul-roof-residential-building_181624-61003.jpg",
-              imageAlt: "Worker performs overhaul of the roof of a residential building",
+              imageSrc: "photo://basement exterior waterproofing foundation membrane drain system",
+              imageAlt: "Exterior basement waterproofing and foundation sealing membrane",
               href: "#contact"
             },
             {
@@ -130,8 +130,8 @@ export default function HomePage() {
               tag: "Masonry",
               meta: "Restoration",
               description: "Expert structural brickwork, block repairs, and foundation wall reinforcement for lasting strength.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bricklayer-worker-installing-brick-masonry-exterior-wall-with-trowel-putty-knife_1150-10143.jpg",
-              imageAlt: "Bricklayer worker installing brick masonry on exterior wall with trowel putty knife",
+              imageSrc: "photo://masonry foundation brick repair wall tuckpointing mortar worker",
+              imageAlt: "Masonry repair craftsman restoring brickwork on foundation",
               href: "#contact"
             },
             {
